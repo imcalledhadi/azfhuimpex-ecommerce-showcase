@@ -36,4 +36,4 @@ Built a full-featured, production **E-Commerce Web Application & Admin Dashboard
 
 - **Live Website:** [https://azfhuimpex.com/](https://azfhuimpex.com/)
 - **Portfolio Showcase:** [abdulhadi-portfolio.web.app/projects](https://abdulhadi-portfolio.web.app/projects)
-- **Developer:** **Muhammad Abdul Hadi** — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Developer:** **Muhammad Abdul Hadi** — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/) · [Portfolio](https://abdulhadi-portfolio.web.app/)
