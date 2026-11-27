@@ -1,5 +1,6 @@
 # AZFHU Impex — Full-Stack E-Commerce Platform (Showcase) 🛒
 
+> **Live Website:** **[azfhuimpex.com](https://azfhuimpex.com/)**  
 > **Note:** This is a **showcase-only repository** for a production client project. Source code, backend APIs, and database schemas are kept private to protect client IP and security.
 
 ![AZFHU Impex Cover](media/cover.png)
@@ -33,5 +34,6 @@ Built a full-featured, production **E-Commerce Web Application & Admin Dashboard
 
 ## 🔗 Links
 
+- **Live Website:** [https://azfhuimpex.com/](https://azfhuimpex.com/)
 - **Portfolio Showcase:** [abdulhadi-portfolio.web.app/projects](https://abdulhadi-portfolio.web.app/projects)
 - **Developer:** **Muhammad Abdul Hadi** — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
